@@ -1,2 +1,4 @@
 build/
+archive/
+datasets/preprocessed_mnist_datasets/
 .vscode/
